@@ -1,5 +1,5 @@
 # 💫 About Me:
-👀VibeCoder<br>🪽Learner
+I don't have a life, I have a contribution graph<br>
 
 
 ## 🌐 Socials:

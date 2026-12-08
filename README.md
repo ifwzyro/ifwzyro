@@ -11,14 +11,9 @@
 
 **Backend Developer · Builder · No lifer Contributor**
 
-> I don't have a social life. I have a contribution graph, and even that isn't green enough.
+Building backend systems, Discord bots, and automation tools for real communities.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-owlcast.bond-0d0d0d?style=for-the-badge&logo=vercel&logoColor=white)](https://owlcast.bond)
 [![Discord](https://img.shields.io/badge/Discord-Profile-0d0d0d?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1431160313071271972)
-
-<br>
-
-<!-- animated contribution graph, refreshed daily by the workflow -->
-<img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution graph" />
 
 </div>

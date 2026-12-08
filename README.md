@@ -1,11 +1,24 @@
-# 💫 About Me:
-I don't have a life, I have a contribution graph<br>
+<div align="center">
 
+<table>
+<tr>
+<td valign="top"><img src="./avi-ascii.svg" width="370" alt="ASCII portrait" /></td>
+<td valign="top"><img src="./info-card.svg" width="490" alt="Experience, stack, highlights" /></td>
+</tr>
+</table>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/2dw4gM7wW4) 
+## Zyro
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Tampermonkey](https://img.shields.io/badge/tampermonkey-%2300485B.svg?style=for-the-badge&logo=tampermonkey&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
+**Backend Developer · Builder · No lifer Contributor**
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+> I don't have a social life. I have a contribution graph, and even that isn't green enough.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-owlcast.bond-0d0d0d?style=for-the-badge&logo=vercel&logoColor=white)](https://owlcast.bond)
+[![Discord](https://img.shields.io/badge/Discord-Profile-0d0d0d?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1431160313071271972)
+
+<br>
+
+<!-- animated contribution graph, refreshed daily by the workflow -->
+<img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution graph" />
+
+</div>

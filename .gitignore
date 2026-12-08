@@ -1,0 +1,13 @@
+# cloned profile repo (not part of the kit)
+/mithun50-repo/
+
+# editor/agent
+/.claude/
+
+# python
+__pycache__/
+*.pyc
+
+# local portrait source and prep
+/52us58o0sx071.png
+/source-prepped.png

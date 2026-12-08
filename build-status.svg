@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="82" viewBox="0 0 860 82">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111111"/>
+      <stop offset="1" stop-color="#080808"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="panel-clip">
+      <rect x="1" y="1" width="858" height="80" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#panel-clip)">
+    <rect width="860" height="82" fill="url(#panel)"/>
+    <path d="M25 21h26" stroke="#777777" stroke-width="2"/>
+    <text x="60" y="24" fill="#858585" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2">LIVE BUILD</text>
+    <text x="25" y="56" fill="#dedede" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="1">OWLCAST AUTOMATION</text>
+    <text x="25" y="70" fill="#777777" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1">DISCORD TOOLS · BACKEND SYSTEMS</text>
+
+    <path d="M365 45h329" stroke="#383838" stroke-width="2"/>
+    <path d="M365 45h329" stroke="#c9c9c9" stroke-width="2" stroke-dasharray="34 295" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="0" to="-329" dur="5s" repeatCount="indefinite"/>
+    </path>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" text-anchor="middle">
+      <circle cx="365" cy="45" r="5" fill="#c9c9c9">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="365" y="65" fill="#858585">API</text>
+      <circle cx="474" cy="45" r="4" fill="#777777">
+        <animate attributeName="fill" values="#555555;#c9c9c9;#555555" dur="2s" begin="0.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="474" y="65" fill="#858585">BOT</text>
+      <circle cx="583" cy="45" r="4" fill="#777777">
+        <animate attributeName="fill" values="#555555;#c9c9c9;#555555" dur="2s" begin="1s" repeatCount="indefinite"/>
+      </circle>
+      <text x="583" y="65" fill="#858585">DATABASE</text>
+      <circle cx="694" cy="45" r="4" fill="#777777">
+        <animate attributeName="fill" values="#555555;#c9c9c9;#555555" dur="2s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="694" y="65" fill="#858585">DEPLOY</text>
+    </g>
+
+    <circle cx="773" cy="41" r="3" fill="#c9c9c9">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="785" y="45" fill="#c9c9c9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1">ACTIVE</text>
+
+    <rect x="-180" y="1" width="180" height="80" fill="url(#sweep)" opacity="0">
+      <animate attributeName="x" from="-180" to="860" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.6;0" keyTimes="0;0.5;1" dur="8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="81" rx="12" fill="none" stroke="#383838">
+    <animate attributeName="stroke-opacity" values="0.35;0.8;0.35" dur="4s" repeatCount="indefinite"/>
+  </rect>
+</svg>

@@ -9,6 +9,8 @@
 
 <img src="./profile-banner.svg" width="860" alt="Animated black-and-white anime night scene introducing Zyro, Backend Developer · Builder · No lifer Contributor" />
 
+<img src="./build-status.svg" width="860" alt="Animated OwlCast build status showing API, bot, database, and deployment stages" />
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-owlcast.bond-0d0d0d?style=for-the-badge&logo=vercel&logoColor=white)](https://owlcast.bond)
 [![Discord](https://img.shields.io/badge/Discord-Profile-0d0d0d?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1431160313071271972)
 

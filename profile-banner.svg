@@ -24,6 +24,12 @@
       <animate attributeName="opacity" values="0.08;0.18;0.08" dur="5s" repeatCount="indefinite"/>
     </circle>
     <circle cx="704" cy="73" r="37" fill="none" stroke="#d8d8d8" stroke-opacity="0.24"/>
+    <ellipse cx="704" cy="73" rx="49" ry="15" fill="none" stroke="#bdbdbd" stroke-opacity="0.24" transform="rotate(-18 704 73)">
+      <animateTransform attributeName="transform" type="rotate" from="-18 704 73" to="342 704 73" dur="28s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle cx="655" cy="73" r="2" fill="#d8d8d8">
+      <animateMotion dur="28s" repeatCount="indefinite" path="M0 0 A49 15 -18 1 1 98 0 A49 15 -18 1 1 0 0"/>
+    </circle>
     <circle cx="704" cy="73" r="29" fill="#e5e5e5">
       <animate attributeName="opacity" values="0.82;1;0.82" dur="5s" repeatCount="indefinite"/>
     </circle>
@@ -39,6 +45,38 @@
       <circle cx="594" cy="34" r="1.2"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.4s" repeatCount="indefinite"/></circle>
       <circle cx="797" cy="43" r="1"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.6s" repeatCount="indefinite"/></circle>
       <circle cx="823" cy="102" r="1.2"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <g fill="none" stroke="#9b9b9b" stroke-width="1.2" stroke-linecap="round" opacity="0.14">
+      <path d="M0 0 Q32 -8 68 0 Q96 8 126 0">
+        <animateTransform attributeName="transform" type="translate" from="220 91" to="310 91" dur="22s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 0 Q24 -6 52 0 Q77 6 104 0">
+        <animateTransform attributeName="transform" type="translate" from="490 111" to="405 111" dur="26s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <g fill="#c8c8c8" opacity="0.7">
+      <path d="M0 0 Q4 4 0 8 Q-4 4 0 0Z">
+        <animateTransform attributeName="transform" type="translate" from="310 -12" to="344 205" dur="10s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0.5;0" keyTimes="0;0.12;0.72;1" dur="10s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 0 Q3 3 0 6 Q-3 3 0 0Z">
+        <animateTransform attributeName="transform" type="translate" from="432 -9" to="400 205" dur="13s" begin="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.6;0.4;0" keyTimes="0;0.12;0.72;1" dur="13s" begin="2s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 0 Q4 4 0 8 Q-4 4 0 0Z">
+        <animateTransform attributeName="transform" type="translate" from="535 -12" to="560 205" dur="12s" begin="4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.7;0.45;0" keyTimes="0;0.12;0.72;1" dur="12s" begin="4s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 0 Q3 3 0 6 Q-3 3 0 0Z">
+        <animateTransform attributeName="transform" type="translate" from="610 -9" to="585 205" dur="11s" begin="1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.6;0.35;0" keyTimes="0;0.12;0.72;1" dur="11s" begin="1s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 0 Q4 4 0 8 Q-4 4 0 0Z">
+        <animateTransform attributeName="transform" type="translate" from="760 -12" to="730 205" dur="14s" begin="5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.65;0.4;0" keyTimes="0;0.12;0.72;1" dur="14s" begin="5s" repeatCount="indefinite"/>
+      </path>
     </g>
 
     <g fill="none" stroke="#bdbdbd" stroke-width="1">

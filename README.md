@@ -7,11 +7,7 @@
 </tr>
 </table>
 
-## Zyro
-
-**Backend Developer · Builder · No lifer Contributor**
-
-Building backend systems, Discord bots, and automation tools for real communities.
+<img src="./profile-banner.svg" width="860" alt="Animated black-and-white anime night scene introducing Zyro, Backend Developer · Builder · No lifer Contributor" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-owlcast.bond-0d0d0d?style=for-the-badge&logo=vercel&logoColor=white)](https://owlcast.bond)
 [![Discord](https://img.shields.io/badge/Discord-Profile-0d0d0d?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1431160313071271972)

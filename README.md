@@ -11,6 +11,8 @@
 
 <img src="./build-status.svg" width="860" alt="Animated OwlCast build status showing API, bot, database, and deployment stages" />
 
+<img src="koi/koi.gif" width="256" alt="My koi" />
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-owlcast.bond-0d0d0d?style=for-the-badge&logo=vercel&logoColor=white)](https://owlcast.bond)
 [![Discord](https://img.shields.io/badge/Discord-Profile-0d0d0d?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1431160313071271972)
 
